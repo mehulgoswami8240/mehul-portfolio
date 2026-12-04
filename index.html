@@ -207,6 +207,24 @@
       background:var(--neon-cyan); color:var(--dark);
       box-shadow:0 0 40px rgba(0,245,255,.6); transform:translateY(-2px);
     }
+    .btn-linkedin {
+      background: transparent; color: #0a66c2;
+      border: 1px solid #0a66c2;
+      box-shadow: 0 0 18px rgba(10,102,194,.25);
+    }
+    .btn-linkedin:hover {
+      background: #0a66c2; color: #fff;
+      box-shadow: 0 0 36px rgba(10,102,194,.6); transform:translateY(-2px);
+    }
+    .btn-github {
+      background: transparent; color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
+      box-shadow: 0 0 18px rgba(255,255,255,.08);
+    }
+    .btn-github:hover {
+      background: #fff; color: var(--dark);
+      box-shadow: 0 0 36px rgba(255,255,255,.4); transform:translateY(-2px);
+    }
     .hero-sys {
       font-family:'Share Tech Mono',monospace;
       font-size:.7rem; letter-spacing:2px;
@@ -578,6 +596,8 @@
     <div class="hero-btns">
       <a href="#contact" class="btn btn-primary">Get In Touch</a>
       <a href="#projects" class="btn btn-secondary">View Projects</a>
+      <a href="https://www.linkedin.com/in/mehul-goswami-6986731ba" target="_blank" class="btn btn-linkedin">🔗 LinkedIn</a>
+      <a href="https://github.com/mehulgoswami8240" target="_blank" class="btn btn-github">🐙 GitHub</a>
     </div>
     <div class="hero-sys">
       <div><span class="hi">SYS:</span> CLEARANCE → <span style="color:var(--neon-yellow)">LEVEL 5 ■■■■■</span></div>
@@ -735,6 +755,12 @@
       <div class="c-item"><div class="c-icon">✉</div><div><div class="c-lbl">Email</div><div class="c-val">mehulgoswami8240@gmail.com</div></div></div>
       <div class="c-item"><div class="c-icon">🎓</div><div><div class="c-lbl">Education</div><div class="c-val">MSc Cyber Security — UWTSD UK</div></div></div>
       <div class="c-item"><div class="c-icon">📍</div><div><div class="c-lbl">Background</div><div class="c-val">UK Graduate · India Origin</div></div></div>
+      <div class="c-item" onclick="window.open('https://www.linkedin.com/in/mehul-goswami-6986731ba','_blank')" style="cursor:pointer">
+        <div class="c-icon">🔗</div><div><div class="c-lbl">LinkedIn</div><div class="c-val">mehul-goswami-6986731ba</div></div>
+      </div>
+      <div class="c-item" onclick="window.open('https://github.com/mehulgoswami8240','_blank')" style="cursor:pointer">
+        <div class="c-icon">🐙</div><div><div class="c-lbl">GitHub</div><div class="c-val">mehulgoswami8240</div></div>
+      </div>
     </div>
     <form class="contact-form" onsubmit="return false;">
       <input class="f-field" type="text"  placeholder="Your Name"/>
